@@ -247,6 +247,7 @@ const AsgardeoServerProviderContent: FC<PropsWithChildren<AsgardeoServerProvider
       userProfile={userProfile}
       updateProfile={updateUserProfileAction}
       isSignedIn={signedIn}
+      sessionExpiresAt={sessionPayload?.exp}
       myOrganizations={myOrganizations}
       getAllOrganizations={getAllOrganizations}
       switchOrganization={switchOrganization}
